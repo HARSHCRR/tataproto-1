@@ -1,0 +1,29 @@
+[project]
+name = "volttwin"
+version = "0.1.0"
+description = "VoltTwin Studio simulation backend: pack network solver, PyBaMM cell studies, API"
+requires-python = ">=3.12,<3.15"
+dependencies = [
+  "fastapi>=0.115",
+  "uvicorn[standard]>=0.30",
+  "pydantic>=2.8",
+  "numpy>=2.0",
+  "scipy>=1.14",
+  "pybamm==26.11.0.1",
+  "python-multipart>=0.0.9",
+]
+
+[dependency-groups]
+dev = ["pytest>=8", "httpx>=0.27"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["volttwin"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-q"

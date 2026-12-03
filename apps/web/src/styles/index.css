@@ -1,0 +1,19 @@
+@import "tailwindcss";
+@import "./tokens.css";
+@import "uplot/dist/uPlot.min.css";
+
+html, body, #root { height: 100%; margin: 0; }
+body { background: var(--color-bg-0); color: var(--color-fg); font-family: var(--font-sans); font-size: 12.5px;
+  -webkit-font-smoothing: antialiased; overflow: hidden; }
+* { box-sizing: border-box; }
+::selection { background: var(--color-accent-soft); }
+:focus-visible { outline: 2px solid var(--color-accent); outline-offset: 1px; }
+input, select, textarea, button { font: inherit; color: inherit; }
+.num { font-variant-numeric: tabular-nums; font-family: var(--font-mono); font-size: 11.5px; }
+.scroll-thin { scrollbar-width: thin; scrollbar-color: var(--color-line-strong) transparent; }
+[data-separator] { background: var(--color-line); transition: background .15s; flex: none; }
+[data-separator]:hover, [data-separator][data-separator-state="drag"] { background: var(--color-accent); }
+.uplot { font-family: var(--font-sans); }
+.u-legend { font-size: 11px; color: var(--color-fg-muted); }
+.u-legend .u-marker { width: 10px; height: 3px; }
+.hatch { background-image: repeating-linear-gradient(45deg, transparent 0 4px, rgba(255,255,255,.06) 4px 8px); }

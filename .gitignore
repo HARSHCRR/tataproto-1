@@ -1,0 +1,27 @@
+# dependencies / environments
+node_modules/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# build + test output
+dist/
+test-results/
+playwright-report/
+*.tsbuildinfo
+
+# local run data (SQLite DB, result .npz) and logs
+services/api/var/
+var-api.log
+*.log
+
+# secrets / local config
+.env
+.env.*
+!.env.example
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/

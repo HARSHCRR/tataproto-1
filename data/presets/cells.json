@@ -1,0 +1,1529 @@
+{
+ "schema_version": "1.0.0",
+ "note": "Curated catalogue. See each cell's data_status and parameter-level provenance.",
+ "cells": [
+  {
+   "id": "lg-m50-ref",
+   "name": "LG INR21700-M50 (PyBaMM Chen2020 reference)",
+   "manufacturer": "LG Energy Solution",
+   "model_number": "INR21700-M50",
+   "chemistry": "NMC",
+   "form_factor": "cylindrical",
+   "data_status": "model_derived",
+   "locked": true,
+   "sources": [
+    {
+     "title": "Chen et al. (2020), Development of experimental techniques for parameterization of multi-scale lithium-ion battery models, J. Electrochem. Soc. 167, 080534",
+     "url": "https://doi.org/10.1149/1945-7111/ab9050"
+    },
+    {
+     "title": "PyBaMM parameter set Chen2020",
+     "url": "https://docs.pybamm.org/en/stable/source/api/parameters/parameter_sets.html",
+     "revision": "26.11.0.1"
+    },
+    {
+     "title": "LG Chem INR21700-M50 product specification (public)",
+     "revision": "not verified"
+    }
+   ],
+   "geometry": {
+    "shape": "cylindrical",
+    "diameter": 0.0211,
+    "height": 0.07015,
+    "terminal": {
+     "diameter": 0.007,
+     "height": 0.0008
+    }
+   },
+   "mass_kg": 0.069,
+   "nominal_capacity_Ah": 5.1454,
+   "nominal_voltage_V": 3.63,
+   "v_min_V": 2.5,
+   "v_max_V": 4.2,
+   "limits": {
+    "max_continuous_discharge_A": 7.28,
+    "max_continuous_charge_A": 3.395,
+    "charge_T_min_K": 273.15,
+    "charge_T_max_K": 318.15,
+    "discharge_T_min_K": 253.15,
+    "discharge_T_max_K": 333.15,
+    "recommended_note": "Standard charge 0.3C; maximum charge 0.7C; cut-off current 50 mA (public reference values)."
+   },
+   "electrical": {
+    "model": "thevenin1rc",
+    "ocv": {
+     "x": [
+      0.0,
+      0.025,
+      0.05,
+      0.075,
+      0.1,
+      0.125,
+      0.15,
+      0.175,
+      0.2,
+      0.225,
+      0.25,
+      0.275,
+      0.3,
+      0.325,
+      0.35,
+      0.375,
+      0.4,
+      0.425,
+      0.45,
+      0.475,
+      0.5,
+      0.525,
+      0.55,
+      0.575,
+      0.6,
+      0.625,
+      0.65,
+      0.675,
+      0.7,
+      0.725,
+      0.75,
+      0.775,
+      0.8,
+      0.825,
+      0.85,
+      0.875,
+      0.9,
+      0.925,
+      0.95,
+      0.975,
+      1.0
+     ],
+     "y": [
+      2.53657,
+      2.606,
+      2.67542,
+      2.74485,
+      2.81427,
+      2.8837,
+      2.95312,
+      3.02255,
+      3.09197,
+      3.1614,
+      3.23082,
+      3.30025,
+      3.36967,
+      3.4391,
+      3.50852,
+      3.57795,
+      3.64738,
+      3.68911,
+      3.71267,
+      3.73622,
+      3.75977,
+      3.78332,
+      3.80687,
+      3.83042,
+      3.85397,
+      3.87752,
+      3.90107,
+      3.92462,
+      3.94806,
+      3.97074,
+      3.99342,
+      4.01611,
+      4.03879,
+      4.06148,
+      4.07848,
+      4.08705,
+      4.09562,
+      4.10762,
+      4.12408,
+      4.15651,
+      4.2
+     ],
+     "x_name": "soc"
+    },
+    "r0": {
+     "soc": [
+      0.05,
+      0.1,
+      0.2,
+      0.3,
+      0.4,
+      0.5,
+      0.6,
+      0.7,
+      0.8,
+      0.9,
+      0.98
+     ],
+     "temperature_K": [
+      273.15,
+      283.15,
+      298.15,
+      313.15
+     ],
+     "values": [
+      [
+       0.042988,
+       0.037924,
+       0.030833,
+       0.024379
+      ],
+      [
+       0.040612,
+       0.035531,
+       0.028441,
+       0.022095
+      ],
+      [
+       0.037944,
+       0.03287,
+       0.025831,
+       0.019691
+      ],
+      [
+       0.03659,
+       0.031532,
+       0.024545,
+       0.018558
+      ],
+      [
+       0.035814,
+       0.03077,
+       0.023823,
+       0.017933
+      ],
+      [
+       0.035486,
+       0.030452,
+       0.023527,
+       0.017683
+      ],
+      [
+       0.03549,
+       0.030462,
+       0.023543,
+       0.017698
+      ],
+      [
+       0.035868,
+       0.030842,
+       0.023912,
+       0.018019
+      ],
+      [
+       0.036672,
+       0.031649,
+       0.024695,
+       0.018704
+      ],
+      [
+       0.038113,
+       0.033096,
+       0.026114,
+       0.019974
+      ],
+      [
+       0.040314,
+       0.03532,
+       0.028331,
+       0.022043
+      ]
+     ]
+    },
+    "r1": {
+     "soc": [
+      0.05,
+      0.1,
+      0.2,
+      0.3,
+      0.4,
+      0.5,
+      0.6,
+      0.7,
+      0.8,
+      0.9,
+      0.98
+     ],
+     "temperature_K": [
+      273.15,
+      283.15,
+      298.15,
+      313.15
+     ],
+     "values": [
+      [
+       0.05856,
+       0.058496,
+       0.058393,
+       0.05828
+      ],
+      [
+       0.020659,
+       0.020587,
+       0.02054,
+       0.020606
+      ],
+      [
+       0.013501,
+       0.01343,
+       0.013423,
+       0.013605
+      ],
+      [
+       0.012912,
+       0.012866,
+       0.012925,
+       0.013217
+      ],
+      [
+       0.012149,
+       0.012118,
+       0.012217,
+       0.01257
+      ],
+      [
+       0.014331,
+       0.014314,
+       0.014444,
+       0.014843
+      ],
+      [
+       0.016064,
+       0.016047,
+       0.016182,
+       0.016589
+      ],
+      [
+       0.014696,
+       0.014689,
+       0.014839,
+       0.015276
+      ],
+      [
+       0.015322,
+       0.015316,
+       0.015463,
+       0.015903
+      ],
+      [
+       0.018677,
+       0.018587,
+       0.018384,
+       0.018059
+      ],
+      [
+       0.011386,
+       0.011373,
+       0.011456,
+       0.011782
+      ]
+     ]
+    },
+    "c1": {
+     "soc": [
+      0.05,
+      0.1,
+      0.2,
+      0.3,
+      0.4,
+      0.5,
+      0.6,
+      0.7,
+      0.8,
+      0.9,
+      0.98
+     ],
+     "temperature_K": [
+      273.15,
+      283.15,
+      298.15,
+      313.15
+     ],
+     "values": [
+      [
+       791.75,
+       792.43,
+       792.28,
+       790.37
+      ],
+      [
+       1067.13,
+       1068.03,
+       1066.3,
+       1059.21
+      ],
+      [
+       2397.35,
+       2401.44,
+       2386.4,
+       2332.17
+      ],
+      [
+       2138.43,
+       2139.0,
+       2120.06,
+       2064.86
+      ],
+      [
+       2387.39,
+       2386.04,
+       2356.98,
+       2279.71
+      ],
+      [
+       1844.47,
+       1842.6,
+       1822.92,
+       1772.74
+      ],
+      [
+       2198.49,
+       2195.53,
+       2166.73,
+       2094.27
+      ],
+      [
+       2050.89,
+       2047.84,
+       2022.54,
+       1958.44
+      ],
+      [
+       1901.41,
+       1898.99,
+       1878.63,
+       1824.85
+      ],
+      [
+       5204.16,
+       5197.1,
+       5081.89,
+       4759.21
+      ],
+      [
+       1152.63,
+       1152.34,
+       1148.9,
+       1137.34
+      ]
+     ]
+    },
+    "entropic_dUdT": null
+   },
+   "thermal": {
+    "specific_heat_J_kgK": 1100,
+    "k_radial_W_mK": 0.2,
+    "k_axial_W_mK": 30.0,
+    "emissivity": 0.8,
+    "core_mass_fraction": 0.9
+   },
+   "cost": {
+    "unit_cost": 4.0,
+    "currency": "USD",
+    "date": "2026-12",
+    "label": "assumption (not a quote)"
+   },
+   "pybamm": {
+    "parameter_set": "Chen2020",
+    "compatible_models": [
+     "SPM",
+     "SPMe",
+     "DFN"
+    ],
+    "note": "Chen2020 is an LG M50 parameterisation. It is not used for any other cell."
+   },
+   "provenance": {
+    "geometry": {
+     "status": "reference_unverified",
+     "source": "LG Chem INR21700-M50 public product specification",
+     "note": "Public reference value; not checked against a controlled document revision in this build."
+    },
+    "mass_kg": {
+     "status": "reference_unverified",
+     "source": "LG Chem INR21700-M50 public product specification",
+     "note": "Public reference value; not checked against a controlled document revision in this build."
+    },
+    "nominal_voltage_V": {
+     "status": "reference_unverified",
+     "source": "LG Chem INR21700-M50 public product specification",
+     "note": "Public reference value; not checked against a controlled document revision in this build."
+    },
+    "v_min_V": {
+     "status": "reference_unverified",
+     "source": "LG Chem INR21700-M50 public product specification",
+     "note": "Public reference value; not checked against a controlled document revision in this build."
+    },
+    "v_max_V": {
+     "status": "reference_unverified",
+     "source": "LG Chem INR21700-M50 public product specification",
+     "note": "Public reference value; not checked against a controlled document revision in this build."
+    },
+    "limits": {
+     "status": "reference_unverified",
+     "source": "LG Chem INR21700-M50 public product specification",
+     "note": "Public reference value; not checked against a controlled document revision in this build."
+    },
+    "nominal_capacity_Ah": {
+     "status": "model_derived",
+     "source": "PyBaMM 26.11.0.1 Chen2020 via services/api/scripts/derive_ecm_lgm50.py",
+     "note": "C/25 SPMe capacity 4.2->2.5 V at 25 degC"
+    },
+    "electrical.ocv": {
+     "status": "model_derived",
+     "source": "PyBaMM 26.11.0.1 Chen2020 via services/api/scripts/derive_ecm_lgm50.py",
+     "note": "1-RC fit to SPMe pulse responses (isothermal). Not measured data."
+    },
+    "electrical.r0": {
+     "status": "model_derived",
+     "source": "PyBaMM 26.11.0.1 Chen2020 via services/api/scripts/derive_ecm_lgm50.py",
+     "note": "1-RC fit to SPMe pulse responses (isothermal). Not measured data."
+    },
+    "electrical.r1": {
+     "status": "model_derived",
+     "source": "PyBaMM 26.11.0.1 Chen2020 via services/api/scripts/derive_ecm_lgm50.py",
+     "note": "1-RC fit to SPMe pulse responses (isothermal). Not measured data."
+    },
+    "electrical.c1": {
+     "status": "model_derived",
+     "source": "PyBaMM 26.11.0.1 Chen2020 via services/api/scripts/derive_ecm_lgm50.py",
+     "note": "1-RC fit to SPMe pulse responses (isothermal). Not measured data."
+    },
+    "thermal": {
+     "status": "engineering_assumption",
+     "source": "Literature range for cylindrical Li-ion cells (e.g. Drake et al., J. Power Sources 252, 2014)",
+     "note": "Not specific to LG M50."
+    },
+    "cost": {
+     "status": "engineering_assumption",
+     "source": "BOM placeholder"
+    }
+   },
+   "missing_fields": [
+    "electrical.entropic_dUdT (reversible heat omitted)",
+    "OCV temperature dependence",
+    "measured thermal properties",
+    "absolute (abuse) temperature limits"
+   ],
+   "description": "Cylindrical NMC811/graphite-SiOx reference cell. ECM tables are fitted to PyBaMM SPMe (Chen2020); use the PyBaMM Cell Study for the electrochemical model itself."
+  },
+  {
+   "id": "demo-18650-nmc",
+   "name": "Illustrative 18650 NMC 3.0 Ah",
+   "chemistry": "NMC",
+   "form_factor": "cylindrical",
+   "data_status": "illustrative_demo",
+   "locked": false,
+   "geometry": {
+    "shape": "cylindrical",
+    "diameter": 0.0183,
+    "height": 0.065,
+    "terminal": {
+     "diameter": 0.006,
+     "height": 0.0008
+    }
+   },
+   "mass_kg": 0.047,
+   "nominal_capacity_Ah": 3.0,
+   "nominal_voltage_V": 3.6,
+   "v_min_V": 2.5,
+   "v_max_V": 4.2,
+   "limits": {
+    "max_continuous_discharge_A": 10.0,
+    "max_continuous_charge_A": 3.0,
+    "charge_T_min_K": 273.15,
+    "charge_T_max_K": 318.15,
+    "discharge_T_min_K": 253.15,
+    "discharge_T_max_K": 333.15
+   },
+   "electrical": {
+    "model": "rint",
+    "ocv": {
+     "x": [
+      0.0,
+      0.05,
+      0.1,
+      0.2,
+      0.3,
+      0.4,
+      0.5,
+      0.6,
+      0.7,
+      0.8,
+      0.9,
+      1.0
+     ],
+     "y": [
+      3.0,
+      3.3,
+      3.45,
+      3.55,
+      3.62,
+      3.68,
+      3.74,
+      3.82,
+      3.91,
+      3.99,
+      4.08,
+      4.2
+     ],
+     "x_name": "soc"
+    },
+    "r0": {
+     "soc": [
+      0.0,
+      0.1,
+      0.2,
+      0.4,
+      0.6,
+      0.8,
+      0.9,
+      1.0
+     ],
+     "temperature_K": [
+      253.15,
+      273.15,
+      298.15,
+      318.15
+     ],
+     "values": [
+      [
+       0.2014284,
+       0.1004496,
+       0.048,
+       0.0289045
+      ],
+      [
+       0.1475341,
+       0.0735732,
+       0.0351571,
+       0.0211708
+      ],
+      [
+       0.1320931,
+       0.065873,
+       0.0314775,
+       0.018955
+      ],
+      [
+       0.1264017,
+       0.0630348,
+       0.0301213,
+       0.0181383
+      ],
+      [
+       0.1259345,
+       0.0628018,
+       0.03001,
+       0.0180713
+      ],
+      [
+       0.1258962,
+       0.0627827,
+       0.0300008,
+       0.0180658
+      ],
+      [
+       0.1258937,
+       0.0627815,
+       0.0300002,
+       0.0180654
+      ],
+      [
+       0.125893,
+       0.0627811,
+       0.0300001,
+       0.0180653
+      ]
+     ],
+     "interpolation": "bilinear"
+    }
+   },
+   "thermal": {
+    "specific_heat_J_kgK": 1000,
+    "k_radial_W_mK": 0.2,
+    "k_axial_W_mK": 30.0,
+    "emissivity": 0.8
+   },
+   "cost": {
+    "unit_cost": 3.0,
+    "currency": "USD",
+    "date": "2026-12",
+    "label": "illustrative"
+   },
+   "description": "Generic illustrative cylindrical NMC cell (Rint model).",
+   "provenance": {
+    "geometry": {
+     "status": "illustrative_demo",
+     "source": "services/api/scripts/build_catalogue.py",
+     "note": "Synthetic demonstration value; not a real product specification."
+    },
+    "mass_kg": {
+     "status": "illustrative_demo",
+     "source": "services/api/scripts/build_catalogue.py",
+     "note": "Synthetic demonstration value; not a real product specification."
+    },
+    "nominal_capacity_Ah": {
+     "status": "illustrative_demo",
+     "source": "services/api/scripts/build_catalogue.py",
+     "note": "Synthetic demonstration value; not a real product specification."
+    },
+    "nominal_voltage_V": {
+     "status": "illustrative_demo",
+     "source": "services/api/scripts/build_catalogue.py",
+     "note": "Synthetic demonstration value; not a real product specification."
+    },
+    "v_min_V": {
+     "status": "illustrative_demo",
+     "source": "services/api/scripts/build_catalogue.py",
+     "note": "Synthetic demonstration value; not a real product specification."
+    },
+    "v_max_V": {
+     "status": "illustrative_demo",
+     "source": "services/api/scripts/build_catalogue.py",
+     "note": "Synthetic demonstration value; not a real product specification."
+    },
+    "limits": {
+     "status": "illustrative_demo",
+     "source": "services/api/scripts/build_catalogue.py",
+     "note": "Synthetic demonstration value; not a real product specification."
+    },
+    "electrical": {
+     "status": "illustrative_demo",
+     "source": "services/api/scripts/build_catalogue.py",
+     "note": "Synthetic demonstration value; not a real product specification."
+    },
+    "thermal": {
+     "status": "illustrative_demo",
+     "source": "services/api/scripts/build_catalogue.py",
+     "note": "Synthetic demonstration value; not a real product specification."
+    },
+    "cost": {
+     "status": "illustrative_demo",
+     "source": "services/api/scripts/build_catalogue.py",
+     "note": "Synthetic demonstration value; not a real product specification."
+    }
+   },
+   "missing_fields": [
+    "electrical.entropic_dUdT (reversible heat omitted)",
+    "all values are illustrative"
+   ],
+   "sources": [
+    {
+     "title": "Illustrative demo data generated by build_catalogue.py"
+    }
+   ],
+   "pybamm": {
+    "parameter_set": null,
+    "compatible_models": [],
+    "note": "No validated PyBaMM parameter set for this illustrative cell."
+   }
+  },
+  {
+   "id": "demo-26650-lfp",
+   "name": "Illustrative 26650 LFP 3.0 Ah",
+   "chemistry": "LFP",
+   "form_factor": "cylindrical",
+   "data_status": "illustrative_demo",
+   "locked": false,
+   "geometry": {
+    "shape": "cylindrical",
+    "diameter": 0.026,
+    "height": 0.0652,
+    "terminal": {
+     "diameter": 0.008,
+     "height": 0.0008
+    }
+   },
+   "mass_kg": 0.085,
+   "nominal_capacity_Ah": 3.0,
+   "nominal_voltage_V": 3.2,
+   "v_min_V": 2.0,
+   "v_max_V": 3.65,
+   "limits": {
+    "max_continuous_discharge_A": 15.0,
+    "max_continuous_charge_A": 3.0,
+    "charge_T_min_K": 273.15,
+    "charge_T_max_K": 318.15,
+    "discharge_T_min_K": 253.15,
+    "discharge_T_max_K": 333.15
+   },
+   "electrical": {
+    "model": "rint",
+    "ocv": {
+     "x": [
+      0.0,
+      0.03,
+      0.07,
+      0.15,
+      0.3,
+      0.5,
+      0.7,
+      0.9,
+      0.97,
+      1.0
+     ],
+     "y": [
+      2.5,
+      2.95,
+      3.15,
+      3.22,
+      3.26,
+      3.29,
+      3.31,
+      3.34,
+      3.4,
+      3.6
+     ],
+     "x_name": "soc"
+    },
+    "r0": {
+     "soc": [
+      0.0,
+      0.1,
+      0.2,
+      0.4,
+      0.6,
+      0.8,
+      0.9,
+      1.0
+     ],
+     "temperature_K": [
+      253.15,
+      273.15,
+      298.15,
+      318.15
+     ],
+     "values": [
+      [
+       0.1921982,
+       0.0805441,
+       0.032,
+       0.0169748
+      ],
+      [
+       0.1407735,
+       0.0589936,
+       0.0234381,
+       0.012433
+      ],
+      [
+       0.1260401,
+       0.0528193,
+       0.020985,
+       0.0111318
+      ],
+      [
+       0.1206095,
+       0.0505436,
+       0.0200809,
+       0.0106521
+      ],
+      [
+       0.1201638,
+       0.0503567,
+       0.0200066,
+       0.0106128
+      ],
+      [
+       0.1201272,
+       0.0503414,
+       0.0200005,
+       0.0106095
+      ],
+      [
+       0.1201248,
+       0.0503404,
+       0.0200002,
+       0.0106093
+      ],
+      [
+       0.1201242,
+       0.0503402,
+       0.02,
+       0.0106093
+      ]
+     ],
+     "interpolation": "bilinear"
+    }
+   },
+   "thermal": {
+    "specific_heat_J_kgK": 1050,
+    "k_radial_W_mK": 0.3,
+    "k_axial_W_mK": 30.0,
+    "emissivity": 0.8
+   },
+   "cost": {
+    "unit_cost": 3.5,
+    "currency": "USD",
+    "date": "2026-12",
+    "label": "illustrative"
+   },
+   "description": "Cylindrical LFP \u2014 shows that form factor and chemistry are independent properties.",
+   "provenance": {
+    "geometry": {
+     "status": "illustrative_demo",
+     "source": "services/api/scripts/build_catalogue.py",
+     "note": "Synthetic demonstration value; not a real product specification."
+    },
+    "mass_kg": {
+     "status": "illustrative_demo",
+     "source": "services/api/scripts/build_catalogue.py",
+     "note": "Synthetic demonstration value; not a real product specification."
+    },
+    "nominal_capacity_Ah": {
+     "status": "illustrative_demo",
+     "source": "services/api/scripts/build_catalogue.py",
+     "note": "Synthetic demonstration value; not a real product specification."
+    },
+    "nominal_voltage_V": {
+     "status": "illustrative_demo",
+     "source": "services/api/scripts/build_catalogue.py",
+     "note": "Synthetic demonstration value; not a real product specification."
+    },
+    "v_min_V": {
+     "status": "illustrative_demo",
+     "source": "services/api/scripts/build_catalogue.py",
+     "note": "Synthetic demonstration value; not a real product specification."
+    },
+    "v_max_V": {
+     "status": "illustrative_demo",
+     "source": "services/api/scripts/build_catalogue.py",
+     "note": "Synthetic demonstration value; not a real product specification."
+    },
+    "limits": {
+     "status": "illustrative_demo",
+     "source": "services/api/scripts/build_catalogue.py",
+     "note": "Synthetic demonstration value; not a real product specification."
+    },
+    "electrical": {
+     "status": "illustrative_demo",
+     "source": "services/api/scripts/build_catalogue.py",
+     "note": "Synthetic demonstration value; not a real product specification."
+    },
+    "thermal": {
+     "status": "illustrative_demo",
+     "source": "services/api/scripts/build_catalogue.py",
+     "note": "Synthetic demonstration value; not a real product specification."
+    },
+    "cost": {
+     "status": "illustrative_demo",
+     "source": "services/api/scripts/build_catalogue.py",
+     "note": "Synthetic demonstration value; not a real product specification."
+    }
+   },
+   "missing_fields": [
+    "electrical.entropic_dUdT (reversible heat omitted)",
+    "all values are illustrative"
+   ],
+   "sources": [
+    {
+     "title": "Illustrative demo data generated by build_catalogue.py"
+    }
+   ],
+   "pybamm": {
+    "parameter_set": null,
+    "compatible_models": [],
+    "note": "No validated PyBaMM parameter set for this illustrative cell."
+   }
+  },
+  {
+   "id": "demo-pris-lfp-50",
+   "name": "Illustrative prismatic LFP 50 Ah",
+   "chemistry": "LFP",
+   "form_factor": "prismatic",
+   "data_status": "illustrative_demo",
+   "locked": false,
+   "geometry": {
+    "shape": "prismatic",
+    "width": 0.148,
+    "depth": 0.027,
+    "height": 0.11,
+    "terminal": {
+     "width": 0.02,
+     "depth": 0.015,
+     "height": 0.004,
+     "offset": 0.045
+    }
+   },
+   "mass_kg": 1.0,
+   "nominal_capacity_Ah": 50.0,
+   "nominal_voltage_V": 3.2,
+   "v_min_V": 2.5,
+   "v_max_V": 3.65,
+   "limits": {
+    "max_continuous_discharge_A": 100.0,
+    "max_continuous_charge_A": 50.0,
+    "charge_T_min_K": 273.15,
+    "charge_T_max_K": 328.15,
+    "discharge_T_min_K": 253.15,
+    "discharge_T_max_K": 333.15
+   },
+   "electrical": {
+    "model": "thevenin1rc",
+    "ocv": {
+     "x": [
+      0.0,
+      0.03,
+      0.07,
+      0.15,
+      0.3,
+      0.5,
+      0.7,
+      0.9,
+      0.97,
+      1.0
+     ],
+     "y": [
+      2.5,
+      2.95,
+      3.15,
+      3.22,
+      3.26,
+      3.29,
+      3.31,
+      3.34,
+      3.4,
+      3.6
+     ],
+     "x_name": "soc"
+    },
+    "r0": {
+     "soc": [
+      0.0,
+      0.1,
+      0.2,
+      0.4,
+      0.6,
+      0.8,
+      0.9,
+      1.0
+     ],
+     "temperature_K": [
+      253.15,
+      273.15,
+      298.15,
+      318.15
+     ],
+     "values": [
+      [
+       0.0076879,
+       0.0032218,
+       0.00128,
+       0.000679
+      ],
+      [
+       0.0056309,
+       0.0023597,
+       0.0009375,
+       0.0004973
+      ],
+      [
+       0.0050416,
+       0.0021128,
+       0.0008394,
+       0.0004453
+      ],
+      [
+       0.0048244,
+       0.0020217,
+       0.0008032,
+       0.0004261
+      ],
+      [
+       0.0048066,
+       0.0020143,
+       0.0008003,
+       0.0004245
+      ],
+      [
+       0.0048051,
+       0.0020137,
+       0.0008,
+       0.0004244
+      ],
+      [
+       0.004805,
+       0.0020136,
+       0.0008,
+       0.0004244
+      ],
+      [
+       0.004805,
+       0.0020136,
+       0.0008,
+       0.0004244
+      ]
+     ],
+     "interpolation": "bilinear"
+    },
+    "r1": {
+     "soc": [
+      0.0,
+      0.1,
+      0.2,
+      0.4,
+      0.6,
+      0.8,
+      0.9,
+      1.0
+     ],
+     "temperature_K": [
+      253.15,
+      273.15,
+      298.15,
+      318.15
+     ],
+     "values": [
+      [
+       0.0042043,
+       0.0017619,
+       0.0007,
+       0.0003713
+      ],
+      [
+       0.0033473,
+       0.0014027,
+       0.0005573,
+       0.0002956
+      ],
+      [
+       0.0031017,
+       0.0012998,
+       0.0005164,
+       0.0002739
+      ],
+      [
+       0.0030112,
+       0.0012619,
+       0.0005013,
+       0.0002659
+      ],
+      [
+       0.0030038,
+       0.0012588,
+       0.0005001,
+       0.0002653
+      ],
+      [
+       0.0030032,
+       0.0012585,
+       0.0005,
+       0.0002652
+      ],
+      [
+       0.0030031,
+       0.0012585,
+       0.0005,
+       0.0002652
+      ],
+      [
+       0.0030031,
+       0.0012585,
+       0.0005,
+       0.0002652
+      ]
+     ],
+     "interpolation": "bilinear"
+    },
+    "c1": {
+     "soc": [
+      0.0,
+      1.0
+     ],
+     "temperature_K": [
+      298.15
+     ],
+     "values": [
+      [
+       40000.0
+      ],
+      [
+       40000.0
+      ]
+     ],
+     "interpolation": "bilinear"
+    }
+   },
+   "thermal": {
+    "specific_heat_J_kgK": 1100,
+    "k_radial_W_mK": 1.0,
+    "k_axial_W_mK": 20.0,
+    "emissivity": 0.9
+   },
+   "cost": {
+    "unit_cost": 25.0,
+    "currency": "USD",
+    "date": "2026-12",
+    "label": "illustrative"
+   },
+   "description": "Illustrative prismatic LFP cell (1-RC model).",
+   "provenance": {
+    "geometry": {
+     "status": "illustrative_demo",
+     "source": "services/api/scripts/build_catalogue.py",
+     "note": "Synthetic demonstration value; not a real product specification."
+    },
+    "mass_kg": {
+     "status": "illustrative_demo",
+     "source": "services/api/scripts/build_catalogue.py",
+     "note": "Synthetic demonstration value; not a real product specification."
+    },
+    "nominal_capacity_Ah": {
+     "status": "illustrative_demo",
+     "source": "services/api/scripts/build_catalogue.py",
+     "note": "Synthetic demonstration value; not a real product specification."
+    },
+    "nominal_voltage_V": {
+     "status": "illustrative_demo",
+     "source": "services/api/scripts/build_catalogue.py",
+     "note": "Synthetic demonstration value; not a real product specification."
+    },
+    "v_min_V": {
+     "status": "illustrative_demo",
+     "source": "services/api/scripts/build_catalogue.py",
+     "note": "Synthetic demonstration value; not a real product specification."
+    },
+    "v_max_V": {
+     "status": "illustrative_demo",
+     "source": "services/api/scripts/build_catalogue.py",
+     "note": "Synthetic demonstration value; not a real product specification."
+    },
+    "limits": {
+     "status": "illustrative_demo",
+     "source": "services/api/scripts/build_catalogue.py",
+     "note": "Synthetic demonstration value; not a real product specification."
+    },
+    "electrical": {
+     "status": "illustrative_demo",
+     "source": "services/api/scripts/build_catalogue.py",
+     "note": "Synthetic demonstration value; not a real product specification."
+    },
+    "thermal": {
+     "status": "illustrative_demo",
+     "source": "services/api/scripts/build_catalogue.py",
+     "note": "Synthetic demonstration value; not a real product specification."
+    },
+    "cost": {
+     "status": "illustrative_demo",
+     "source": "services/api/scripts/build_catalogue.py",
+     "note": "Synthetic demonstration value; not a real product specification."
+    }
+   },
+   "missing_fields": [
+    "electrical.entropic_dUdT (reversible heat omitted)",
+    "all values are illustrative"
+   ],
+   "sources": [
+    {
+     "title": "Illustrative demo data generated by build_catalogue.py"
+    }
+   ],
+   "pybamm": {
+    "parameter_set": null,
+    "compatible_models": [],
+    "note": "No validated PyBaMM parameter set for this illustrative cell."
+   }
+  },
+  {
+   "id": "demo-pouch-nmc-20",
+   "name": "Illustrative pouch NMC 20 Ah",
+   "chemistry": "NMC",
+   "form_factor": "pouch",
+   "data_status": "illustrative_demo",
+   "locked": false,
+   "geometry": {
+    "shape": "pouch",
+    "width": 0.16,
+    "thickness": 0.0073,
+    "height": 0.227,
+    "tab": {
+     "width": 0.045,
+     "depth": 0.0004,
+     "height": 0.025,
+     "offset": 0.045
+    }
+   },
+   "mass_kg": 0.42,
+   "nominal_capacity_Ah": 20.0,
+   "nominal_voltage_V": 3.65,
+   "v_min_V": 2.8,
+   "v_max_V": 4.2,
+   "limits": {
+    "max_continuous_discharge_A": 60.0,
+    "max_continuous_charge_A": 20.0,
+    "charge_T_min_K": 278.15,
+    "charge_T_max_K": 318.15,
+    "discharge_T_min_K": 253.15,
+    "discharge_T_max_K": 328.15
+   },
+   "electrical": {
+    "model": "thevenin1rc",
+    "ocv": {
+     "x": [
+      0.0,
+      0.05,
+      0.1,
+      0.2,
+      0.3,
+      0.4,
+      0.5,
+      0.6,
+      0.7,
+      0.8,
+      0.9,
+      1.0
+     ],
+     "y": [
+      3.0,
+      3.3,
+      3.45,
+      3.55,
+      3.62,
+      3.68,
+      3.74,
+      3.82,
+      3.91,
+      3.99,
+      4.08,
+      4.2
+     ],
+     "x_name": "soc"
+    },
+    "r0": {
+     "soc": [
+      0.0,
+      0.1,
+      0.2,
+      0.4,
+      0.6,
+      0.8,
+      0.9,
+      1.0
+     ],
+     "temperature_K": [
+      253.15,
+      273.15,
+      298.15,
+      318.15
+     ],
+     "values": [
+      [
+       0.0154995,
+       0.0072099,
+       0.0032,
+       0.0018317
+      ],
+      [
+       0.0113524,
+       0.0052808,
+       0.0023438,
+       0.0013416
+      ],
+      [
+       0.0101643,
+       0.0047281,
+       0.0020985,
+       0.0012012
+      ],
+      [
+       0.0097263,
+       0.0045244,
+       0.0020081,
+       0.0011494
+      ],
+      [
+       0.0096904,
+       0.0045077,
+       0.0020007,
+       0.0011452
+      ],
+      [
+       0.0096874,
+       0.0045063,
+       0.0020001,
+       0.0011448
+      ],
+      [
+       0.0096873,
+       0.0045062,
+       0.002,
+       0.0011448
+      ],
+      [
+       0.0096872,
+       0.0045062,
+       0.002,
+       0.0011448
+      ]
+     ],
+     "interpolation": "bilinear"
+    },
+    "r1": {
+     "soc": [
+      0.0,
+      0.1,
+      0.2,
+      0.4,
+      0.6,
+      0.8,
+      0.9,
+      1.0
+     ],
+     "temperature_K": [
+      253.15,
+      273.15,
+      298.15,
+      318.15
+     ],
+     "values": [
+      [
+       0.0081372,
+       0.0037852,
+       0.00168,
+       0.0009616
+      ],
+      [
+       0.0064784,
+       0.0030136,
+       0.0013375,
+       0.0007656
+      ],
+      [
+       0.0060032,
+       0.0027925,
+       0.0012394,
+       0.0007094
+      ],
+      [
+       0.005828,
+       0.002711,
+       0.0012032,
+       0.0006887
+      ],
+      [
+       0.0058136,
+       0.0027043,
+       0.0012003,
+       0.000687
+      ],
+      [
+       0.0058124,
+       0.0027038,
+       0.0012,
+       0.0006869
+      ],
+      [
+       0.0058123,
+       0.0027037,
+       0.0012,
+       0.0006869
+      ],
+      [
+       0.0058123,
+       0.0027037,
+       0.0012,
+       0.0006869
+      ]
+     ],
+     "interpolation": "bilinear"
+    },
+    "c1": {
+     "soc": [
+      0.0,
+      1.0
+     ],
+     "temperature_K": [
+      298.15
+     ],
+     "values": [
+      [
+       15000.0
+      ],
+      [
+       15000.0
+      ]
+     ],
+     "interpolation": "bilinear"
+    }
+   },
+   "thermal": {
+    "specific_heat_J_kgK": 1050,
+    "k_radial_W_mK": 0.8,
+    "k_axial_W_mK": 25.0,
+    "emissivity": 0.85
+   },
+   "cost": {
+    "unit_cost": 18.0,
+    "currency": "USD",
+    "date": "2026-12",
+    "label": "illustrative"
+   },
+   "description": "Illustrative pouch NMC cell with distinct charge (5-45 degC) and discharge limits.",
+   "provenance": {
+    "geometry": {
+     "status": "illustrative_demo",
+     "source": "services/api/scripts/build_catalogue.py",
+     "note": "Synthetic demonstration value; not a real product specification."
+    },
+    "mass_kg": {
+     "status": "illustrative_demo",
+     "source": "services/api/scripts/build_catalogue.py",
+     "note": "Synthetic demonstration value; not a real product specification."
+    },
+    "nominal_capacity_Ah": {
+     "status": "illustrative_demo",
+     "source": "services/api/scripts/build_catalogue.py",
+     "note": "Synthetic demonstration value; not a real product specification."
+    },
+    "nominal_voltage_V": {
+     "status": "illustrative_demo",
+     "source": "services/api/scripts/build_catalogue.py",
+     "note": "Synthetic demonstration value; not a real product specification."
+    },
+    "v_min_V": {
+     "status": "illustrative_demo",
+     "source": "services/api/scripts/build_catalogue.py",
+     "note": "Synthetic demonstration value; not a real product specification."
+    },
+    "v_max_V": {
+     "status": "illustrative_demo",
+     "source": "services/api/scripts/build_catalogue.py",
+     "note": "Synthetic demonstration value; not a real product specification."
+    },
+    "limits": {
+     "status": "illustrative_demo",
+     "source": "services/api/scripts/build_catalogue.py",
+     "note": "Synthetic demonstration value; not a real product specification."
+    },
+    "electrical": {
+     "status": "illustrative_demo",
+     "source": "services/api/scripts/build_catalogue.py",
+     "note": "Synthetic demonstration value; not a real product specification."
+    },
+    "thermal": {
+     "status": "illustrative_demo",
+     "source": "services/api/scripts/build_catalogue.py",
+     "note": "Synthetic demonstration value; not a real product specification."
+    },
+    "cost": {
+     "status": "illustrative_demo",
+     "source": "services/api/scripts/build_catalogue.py",
+     "note": "Synthetic demonstration value; not a real product specification."
+    }
+   },
+   "missing_fields": [
+    "electrical.entropic_dUdT (reversible heat omitted)",
+    "all values are illustrative"
+   ],
+   "sources": [
+    {
+     "title": "Illustrative demo data generated by build_catalogue.py"
+    }
+   ],
+   "pybamm": {
+    "parameter_set": null,
+    "compatible_models": [],
+    "note": "No validated PyBaMM parameter set for this illustrative cell."
+   }
+  }
+ ]
+}

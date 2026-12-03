@@ -1,0 +1,85 @@
+{
+  "note": "Assembly templates. The editor generates canonical designs from these specs (apps/web/src/domain/layout.ts). Legacy poster templates are illustrative only; their results are recomputed, never copied.",
+  "templates": [
+    {
+      "id": "sample-m50-4s3p",
+      "name": "Sample module — 4S3P LG M50 (21700), liquid plate",
+      "description": "Editable sample: 12 cylindrical cells on a liquid-cooled aluminium plate inside an aluminium enclosure.",
+      "cell": "lg-m50-ref",
+      "layout": {"kind": "rect", "series": 4, "parallel": 3, "gap_mm": 2.0, "orientation": "vertical", "alternate_polarity": true, "layers": 1},
+      "enclosure": {"shape": "box", "margin_mm": 6, "wall_mm": 2.5, "material": "aluminium_6061", "headroom_mm": 8},
+      "plate": {"mode": "liquid"},
+      "fan": false,
+      "sensors": "corners"
+    },
+    {
+      "id": "cyl-hex-18650-5s4p",
+      "name": "Cylindrical hexagonal — 5S4P illustrative 18650, forced air",
+      "description": "Staggered (hexagonal) lattice with a forced-air boundary along +X.",
+      "cell": "demo-18650-nmc",
+      "layout": {"kind": "hex", "series": 5, "parallel": 4, "gap_mm": 1.5, "orientation": "vertical", "alternate_polarity": true, "layers": 1},
+      "enclosure": {"shape": "box", "margin_mm": 8, "wall_mm": 2.0, "material": "abs", "headroom_mm": 10},
+      "plate": null,
+      "fan": true,
+      "sensors": "corners"
+    },
+    {
+      "id": "prismatic-lfp-4s1p",
+      "name": "Prismatic stack — 4S1P illustrative LFP 50 Ah",
+      "description": "Face-to-face stacked prismatic cells on a cooling plate.",
+      "cell": "demo-pris-lfp-50",
+      "layout": {"kind": "stack", "series": 4, "parallel": 1, "gap_mm": 1.0, "orientation": "vertical", "alternate_polarity": true, "layers": 1},
+      "enclosure": {"shape": "box", "margin_mm": 8, "wall_mm": 3.0, "material": "aluminium_6061", "headroom_mm": 12},
+      "plate": {"mode": "passive"},
+      "fan": false,
+      "sensors": "corners"
+    },
+    {
+      "id": "pouch-nmc-6s2p",
+      "name": "Pouch stack — 6S2P illustrative NMC 20 Ah",
+      "description": "Stacked pouch cells with thin gaps on a liquid plate.",
+      "cell": "demo-pouch-nmc-20",
+      "layout": {"kind": "stack", "series": 6, "parallel": 2, "gap_mm": 0.8, "orientation": "vertical", "alternate_polarity": true, "layers": 1},
+      "enclosure": {"shape": "box", "margin_mm": 8, "wall_mm": 3.0, "material": "aluminium_6061", "headroom_mm": 20},
+      "plate": {"mode": "liquid"},
+      "fan": false,
+      "sensors": "corners"
+    },
+    {
+      "id": "l-shape-26650-lfp",
+      "name": "L-shaped pack — illustrative 26650 LFP, 4S5P",
+      "description": "L-shaped enclosure populated on a rectangular lattice; shows cylindrical LFP (chemistry is independent of shape).",
+      "cell": "demo-26650-lfp",
+      "layout": {"kind": "rect", "series": 4, "parallel": 5, "gap_mm": 2.0, "orientation": "vertical", "alternate_polarity": true, "layers": 1},
+      "enclosure": {"shape": "l_shape", "margin_mm": 6, "wall_mm": 2.5, "material": "aluminium_6061", "headroom_mm": 8, "notch_frac": 0.4},
+      "plate": null,
+      "fan": false,
+      "sensors": "corners",
+      "fill_enclosure": true
+    },
+    {
+      "id": "legacy-13s9p",
+      "name": "Legacy poster 13S9P (illustrative, 18650)",
+      "description": "Configuration named on the original VoltTwin poster. Illustrative cell data; results are recomputed by the solver, not copied from the poster.",
+      "cell": "demo-18650-nmc",
+      "layout": {"kind": "rect", "series": 13, "parallel": 9, "gap_mm": 1.5, "orientation": "vertical", "alternate_polarity": true, "layers": 1},
+      "enclosure": {"shape": "box", "margin_mm": 8, "wall_mm": 2.5, "material": "aluminium_6061", "headroom_mm": 10},
+      "plate": {"mode": "passive"},
+      "fan": false,
+      "sensors": "corners",
+      "legacy": true
+    },
+    {
+      "id": "legacy-15s13p",
+      "name": "Legacy poster 15S13P (illustrative, 18650)",
+      "description": "Configuration named on the original VoltTwin poster. Illustrative cell data; results are recomputed.",
+      "cell": "demo-18650-nmc",
+      "layout": {"kind": "rect", "series": 15, "parallel": 13, "gap_mm": 1.5, "orientation": "vertical", "alternate_polarity": true, "layers": 1},
+      "enclosure": {"shape": "box", "margin_mm": 8, "wall_mm": 2.5, "material": "aluminium_6061", "headroom_mm": 10},
+      "plate": {"mode": "passive"},
+      "fan": false,
+      "sensors": "corners",
+      "legacy": true
+    }
+  ]
+}

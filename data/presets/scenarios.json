@@ -1,0 +1,45 @@
+{
+  "note": "Editable scenario presets: user-defined conditions, not weather predictions. Currents in C are referenced to the pack nominal capacity (min over groups of the sum of cell nominal capacities).",
+  "scenarios": [
+    {"id": "lab-ambient", "name": "Laboratory ambient (25 °C): 1C discharge, rest, CC-CV 0.5C",
+     "description": "Full cycle at 25 °C with natural convection.",
+     "ambient": {"mode": "constant", "T_K": 298.15}, "initial_temperature_K": 298.15, "initial_soc": 1.0, "external_h_W_m2K": 6.0,
+     "protocol": [
+       {"id": "dis", "kind": "cc", "direction": "discharge", "value": 1.0, "unit": "C", "until": {"v_cell_min_V": 2.7}},
+       {"id": "rest", "kind": "rest", "duration_s": 900},
+       {"id": "chg", "kind": "cccv", "value": 0.5, "unit": "C", "cv_voltage_cell_V": 4.2, "cutoff_value": 0.05, "cutoff_unit": "C"}]},
+    {"id": "hot-ambient", "name": "Hot ambient (45 °C): 1C discharge",
+     "description": "High ambient and initial temperature; derating may occur depending on cell limits.",
+     "ambient": {"mode": "constant", "T_K": 318.15}, "initial_temperature_K": 318.15, "initial_soc": 1.0, "external_h_W_m2K": 6.0,
+     "protocol": [{"id": "dis", "kind": "cc", "direction": "discharge", "value": 1.0, "unit": "C", "until": {"v_cell_min_V": 2.7}}]},
+    {"id": "cold-ambient", "name": "Cold ambient (−10 °C): discharge then 0.5C charge",
+     "description": "Charging may be blocked by the cell's minimum charge temperature. This is intended behaviour.",
+     "ambient": {"mode": "constant", "T_K": 263.15}, "initial_temperature_K": 263.15, "initial_soc": 0.8, "external_h_W_m2K": 6.0,
+     "protocol": [
+       {"id": "dis", "kind": "cc", "direction": "discharge", "value": 0.5, "unit": "C", "until": {"max_duration_s": 1800, "v_cell_min_V": 2.7}},
+       {"id": "chg", "kind": "cccv", "value": 0.5, "unit": "C", "cv_voltage_cell_V": 4.2, "cutoff_value": 0.05, "cutoff_unit": "C"}]},
+    {"id": "ambient-ramp", "name": "Ambient ramp 20 → 40 °C over 2 h: 0.5C discharge",
+     "ambient": {"mode": "series", "T_K": 293.15, "series": [[0, 293.15], [7200, 313.15]]}, "initial_temperature_K": 293.15,
+     "initial_soc": 1.0, "external_h_W_m2K": 6.0,
+     "protocol": [{"id": "dis", "kind": "cc", "direction": "discharge", "value": 0.5, "unit": "C", "until": {"v_cell_min_V": 2.7}}]},
+    {"id": "charge-heat", "name": "Charging heat load (30 °C): CC-CV 0.7C from 10 % SOC",
+     "ambient": {"mode": "constant", "T_K": 303.15}, "initial_temperature_K": 303.15, "initial_soc": 0.1, "external_h_W_m2K": 6.0,
+     "protocol": [{"id": "chg", "kind": "cccv", "value": 0.7, "unit": "C", "cv_voltage_cell_V": 4.2, "cutoff_value": 0.05, "cutoff_unit": "C"}]},
+    {"id": "pulses", "name": "Repeated discharge pulses: 3 × (5 × 60 s 1.5C / 60 s rest, then 5 min rest)",
+     "ambient": {"mode": "constant", "T_K": 298.15}, "initial_temperature_K": 298.15, "initial_soc": 0.9, "external_h_W_m2K": 6.0,
+     "protocol": [{"id": "rep", "kind": "repeat", "count": 3, "steps": [
+       {"id": "pul", "kind": "pulse", "direction": "discharge", "high_value": 1.5, "low_value": 0.0, "unit": "C", "t_high_s": 60, "t_low_s": 60, "cycles": 5, "until": {"v_cell_min_V": 2.7}},
+       {"id": "rst", "kind": "rest", "duration_s": 300}]}],
+     "solver": {"output_dt_s": 5}},
+    {"id": "fan-failure", "name": "Forced-air fan failure at 15 min (35 °C): 1C discharge",
+     "description": "Requires a fan boundary in the design. The BMS reacts to probe temperatures.",
+     "ambient": {"mode": "constant", "T_K": 308.15}, "initial_temperature_K": 308.15, "initial_soc": 1.0, "external_h_W_m2K": 6.0,
+     "events": [{"id": "ff", "t_s": 900, "kind": "fan_failure", "target_id": null}],
+     "protocol": [{"id": "dis", "kind": "cc", "direction": "discharge", "value": 1.0, "unit": "C", "until": {"v_cell_min_V": 2.7}}]},
+    {"id": "coolant-failure", "name": "Coolant loop failure at 10 min (30 °C): CC-CV 0.7C",
+     "description": "Requires a liquid-cooled plate. Flow stops; coolant becomes stagnant.",
+     "ambient": {"mode": "constant", "T_K": 303.15}, "initial_temperature_K": 303.15, "initial_soc": 0.1, "external_h_W_m2K": 6.0,
+     "events": [{"id": "cf", "t_s": 600, "kind": "coolant_failure", "target_id": null}],
+     "protocol": [{"id": "chg", "kind": "cccv", "value": 0.7, "unit": "C", "cv_voltage_cell_V": 4.2, "cutoff_value": 0.05, "cutoff_unit": "C"}]}
+  ]
+}
